@@ -1,6 +1,6 @@
 # Module 01: JavaScript foundations
 
-[Home](../README.md) · [Learning guide](../00-learning-roadmap/README.md)
+[Home](../README.md) · [Learning guide](../00-learning-roadmap/README.md) · [Next module](../02-typescript-fundamentals/README.md)
 
 TypeScript adds types to JavaScript and does not change how it runs. A clear model of values, functions and asynchronous behaviour makes type errors far easier to understand.
 
