@@ -1,6 +1,6 @@
 # Module 03: Intermediate TypeScript
 
-[Home](../README.md) · [Previous module](../02-typescript-fundamentals/README.md)
+[Home](../README.md) · [Previous module](../02-typescript-fundamentals/README.md) · [Next module](../04-advanced-typescript/README.md)
 
 This module moves from describing values to deriving types, so that one change updates everything that depends on it.
 

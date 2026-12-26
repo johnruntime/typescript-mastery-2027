@@ -10,7 +10,9 @@
     "links": "node scripts/check-links.ts",
     "typecheck": "tsc --noEmit",
     "examples": "node scripts/run-examples.ts",
-    "check": "npm run format:check && npm run typecheck && npm run links && npm run examples",
+    "demo:decorators": "tsc -p 04-advanced-typescript/decorators/demo && node 04-advanced-typescript/decorators/demo/dist/logged.js",
+    "demo:compiler": "cd 04-advanced-typescript/compiler-api/demo && npm install --no-audit --no-fund && npm start",
+    "check": "npm run format:check && npm run typecheck && npm run links && npm run examples && npm run demo:decorators",
     "format:check": "prettier --check \"**/*.{js,ts,json,yml}\""
   },
   "devDependencies": {
