@@ -6,5 +6,6 @@
 
 - Course README, banner and study schedules.
 - Learning guide.
+- Module 01: JavaScript foundations, with ten lessons and tested solutions.
 - Contribution, conduct and security policies.
 - Type check, link check and CI workflow.

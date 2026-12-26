@@ -3,15 +3,19 @@
   "private": true,
   "type": "module",
   "license": "MIT",
-  "engines": { "node": ">=22.18" },
+  "engines": {
+    "node": ">=22.18"
+  },
   "scripts": {
     "links": "node scripts/check-links.ts",
     "typecheck": "tsc --noEmit",
     "examples": "node scripts/run-examples.ts",
-    "check": "npm run typecheck && npm run links && npm run examples"
+    "check": "npm run format:check && npm run typecheck && npm run links && npm run examples",
+    "format:check": "prettier --check \"**/*.{js,ts,json,yml}\""
   },
   "devDependencies": {
     "@types/node": "^26.0.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "prettier": "^3.0.0"
   }
 }

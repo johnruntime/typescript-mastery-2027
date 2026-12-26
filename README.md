@@ -43,7 +43,7 @@ Study schedules for 30 to 180 days are in [ROADMAP.md](ROADMAP.md). If you are n
 | # | Module | Status |
 |---|--------|--------|
 | 00 | [Learning guide](00-learning-roadmap/README.md) | Ready |
-| 01 | JavaScript foundations | Planned |
+| 01 | [JavaScript foundations](01-javascript-foundations/README.md) | Ready |
 | 02 | TypeScript fundamentals | Planned |
 | 03 | Intermediate TypeScript | Planned |
 | 04 | Advanced TypeScript (generics, `infer`, type-level programming, Compiler API) | Planned |
