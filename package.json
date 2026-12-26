@@ -1,0 +1,17 @@
+{
+  "name": "typescript-mastery-2027",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "links": "node scripts/check-links.ts",
+    "typecheck": "tsc --noEmit",
+    "examples": "node scripts/run-examples.ts",
+    "check": "npm run typecheck && npm run links && npm run examples"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.0",
+    "typescript": "^7.0.2"
+  }
+}

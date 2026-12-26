@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="TypeScript Mastery 2027: from JavaScript foundations to production engineering">
+  <rect width="1200" height="300" rx="16" fill="#0f2a4a"/>
+  <rect x="60" y="70" width="160" height="160" rx="14" fill="#3178c6"/>
+  <text x="200" y="208" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="700" fill="#fff">TS</text>
+  <text x="270" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#fff">TypeScript Mastery 2027</text>
+  <text x="272" y="194" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#b7d3f2">From JavaScript foundations to production engineering</text>
+</svg>
