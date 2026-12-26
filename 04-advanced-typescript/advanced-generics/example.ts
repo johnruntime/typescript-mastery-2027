@@ -24,7 +24,7 @@ class Builder<T extends object> {
 
 const config = new Builder({}).set("host", "localhost").set("port", 80).build();
 assert.equal(config.port.toFixed(0), "80");
-assert.equal(role, "admin");
+assert.equal(role, roles[0]);
 export function mistake(): void {
   // @ts-expect-error: fallback must be one of the options
   pick(["a", "b"], "c");
