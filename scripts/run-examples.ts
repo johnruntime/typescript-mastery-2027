@@ -2,7 +2,7 @@
 import { execFileSync } from "node:child_process";
 import { globSync } from "node:fs";
 
-const files = globSync(["0*-*/**/*.{js,mjs,ts}", "solutions/**/*.{js,mjs,ts}"], {
+const files = globSync(["0*-*/**/*.{js,cjs,mjs,ts}", "solutions/**/*.{js,cjs,mjs,ts}"], {
   exclude: ["**/demo/**", "**/node_modules/**", "**/*.d.ts"],
 });
 

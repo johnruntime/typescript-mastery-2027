@@ -1,6 +1,6 @@
 # Module 04: Advanced TypeScript
 
-[Home](../README.md) · [Previous module](../03-intermediate-typescript/README.md)
+[Home](../README.md) · [Previous module](../03-intermediate-typescript/README.md) · [Next module](../05-typescript-configuration/README.md)
 
 Techniques mostly used by library authors and in shared code. Each lesson says where it pays off.
 

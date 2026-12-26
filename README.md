@@ -47,7 +47,7 @@ Study schedules for 30 to 180 days are in [ROADMAP.md](ROADMAP.md). If you are n
 | 02 | [TypeScript fundamentals](02-typescript-fundamentals/README.md) | Ready |
 | 03 | [Intermediate TypeScript](03-intermediate-typescript/README.md) | Ready |
 | 04 | [Advanced TypeScript](04-advanced-typescript/README.md) (generics, `infer`, type-level programming, Compiler API) | Ready |
-| 05 | Configuration and tooling | Planned |
+| 05 | [Configuration and tooling](05-typescript-configuration/README.md) | Ready |
 | 06 | Frontend (React, Next.js) | Planned |
 | 07 | Backend (Node.js, Express, Fastify, NestJS, databases) | Planned |
 | 08 | Type-safe engineering (Zod, API contracts) | Planned |

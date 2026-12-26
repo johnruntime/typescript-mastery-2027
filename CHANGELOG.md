@@ -10,5 +10,6 @@
 - Module 02: TypeScript fundamentals, with twelve lessons.
 - Module 03: Intermediate TypeScript, with eleven lessons.
 - Module 04: Advanced TypeScript, with decorator and Compiler API demos.
+- Module 05: configuration and tooling, with a workspace demo and ESLint in CI.
 - Contribution, conduct and security policies.
 - Type check, link check and CI workflow.
