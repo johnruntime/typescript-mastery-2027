@@ -1,6 +1,6 @@
 # Module 02: TypeScript fundamentals
 
-[Home](../README.md) · [Previous module](../01-javascript-foundations/README.md)
+[Home](../README.md) · [Previous module](../01-javascript-foundations/README.md) · [Next module](../03-intermediate-typescript/README.md)
 
 ## What TypeScript is
 

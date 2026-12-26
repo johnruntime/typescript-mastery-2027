@@ -8,5 +8,6 @@
 - Learning guide.
 - Module 01: JavaScript foundations, with ten lessons and tested solutions.
 - Module 02: TypeScript fundamentals, with twelve lessons.
+- Module 03: Intermediate TypeScript, with eleven lessons.
 - Contribution, conduct and security policies.
 - Type check, link check and CI workflow.
