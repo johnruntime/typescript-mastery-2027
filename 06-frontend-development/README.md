@@ -1,6 +1,6 @@
 # Module 06: Frontend development
 
-[Home](../README.md) · [Previous module](../05-typescript-configuration/README.md)
+[Home](../README.md) · [Previous module](../05-typescript-configuration/README.md) · [Next module](../07-backend-development/README.md)
 
 The lessons share one tested application, a small task manager in [demo](demo/package.json), plus a [Next.js app](nextjs/demo/package.json).
 
