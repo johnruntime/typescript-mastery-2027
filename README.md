@@ -50,7 +50,7 @@ Study schedules for 30 to 180 days are in [ROADMAP.md](ROADMAP.md). If you are n
 | 05 | [Configuration and tooling](05-typescript-configuration/README.md) | Ready |
 | 06 | [Frontend](06-frontend-development/README.md) (React, Next.js) | Ready |
 | 07 | [Backend](07-backend-development/README.md) (Node.js, Express, Fastify, NestJS, databases) | Ready |
-| 08 | Type-safe engineering (Zod, API contracts) | Planned |
+| 08 | [Type-safe engineering](08-type-safe-engineering/README.md) (Zod, API contracts) | Ready |
 | 09 | Software architecture | Planned |
 | 10 | System design and case studies | Planned |
 | 11 | Testing | Planned |

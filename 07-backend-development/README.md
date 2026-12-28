@@ -1,6 +1,6 @@
 # Module 07: Backend development
 
-[Home](../README.md) · [Previous module](../06-frontend-development/README.md)
+[Home](../README.md) · [Previous module](../06-frontend-development/README.md) · [Next module](../08-type-safe-engineering/README.md)
 
 One task API, built in [demo](demo/package.json) with both Express and Fastify.
 

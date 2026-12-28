@@ -15,5 +15,6 @@
 - Module 07 (part 1): Node.js, REST, Express, Fastify, validation, errors and logging.
 - Module 07 (part 2): authentication, authorization, PostgreSQL, ORMs and MongoDB.
 - Module 07 (part 3): Redis, BullMQ, WebSockets, NestJS and clean architecture.
+- Module 08: runtime validation, contracts and end-to-end type safety.
 - Contribution, conduct and security policies.
 - Type check, link check and CI workflow.
