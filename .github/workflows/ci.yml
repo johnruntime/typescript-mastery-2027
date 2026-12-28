@@ -76,3 +76,28 @@ jobs:
       - name: MongoDB
         working-directory: 07-backend-development/mongodb/demo
         run: npm install && npm run check
+  services:
+    runs-on: ubuntu-latest
+    services:
+      redis:
+        image: redis:8
+        ports: ["6379:6379"]
+        options: >-
+          --health-cmd "redis-cli ping" --health-interval 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 26
+      - name: Redis and BullMQ
+        working-directory: 07-backend-development/redis/demo
+        run: npm install && npm run check
+      - name: WebSockets
+        working-directory: 07-backend-development/websockets/demo
+        run: npm install && npm run check
+      - name: NestJS
+        working-directory: 07-backend-development/nestjs/demo
+        run: npm install && npm run check
+      - name: Clean architecture
+        working-directory: 07-backend-development/clean-architecture/demo
+        run: npm install && npm run check

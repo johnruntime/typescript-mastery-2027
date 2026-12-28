@@ -18,8 +18,15 @@ One task API, built in [demo](demo/package.json) with both Express and Fastify.
 | [PostgreSQL](postgres/README.md) | pooling, transactions, migrations |
 | [Drizzle and Prisma](orms/README.md) | typed database access |
 | [MongoDB](mongodb/README.md) | documents, validation, indexes |
+| [Redis](redis/README.md) | caching, shared rate limits |
+| [Background jobs](background-jobs/README.md) | BullMQ, retries, idempotency |
+| [WebSockets](websockets/README.md) | authentication, rooms, heartbeats |
+| [NestJS](nestjs/README.md) | modules, injection, validation |
+| [Clean architecture](clean-architecture/README.md) | domain, use cases, adapters |
 
-Still to be written: Redis, background jobs, WebSockets, NestJS and clean architecture.
+## Module project
+
+Build an order API: PostgreSQL storage, authentication, a receipt email job and a WebSocket status update.
 
 ## Run it
 
