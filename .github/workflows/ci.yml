@@ -46,3 +46,33 @@ jobs:
       - name: Task API
         working-directory: 07-backend-development/demo
         run: npm install && npm run check
+  data:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_PASSWORD: ci-only-password
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-retries 10
+      mongo:
+        image: mongo:8
+        ports: ["27017:27017"]
+    env:
+      DATABASE_URL: postgres://postgres:ci-only-password@localhost:5432/postgres
+      MONGODB_URL: mongodb://localhost:27017
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 26
+      - name: Authentication
+        working-directory: 07-backend-development/authentication/demo
+        run: npm install && npm run check
+      - name: PostgreSQL
+        working-directory: 07-backend-development/postgres/demo
+        run: npm install && npm run check
+      - name: MongoDB
+        working-directory: 07-backend-development/mongodb/demo
+        run: npm install && npm run check

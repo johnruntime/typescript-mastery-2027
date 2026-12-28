@@ -1,6 +1,6 @@
 # Errors and logging
 
-[Previous](../validation/README.md) · [Module](../README.md)
+[Previous](../validation/README.md) · [Module](../README.md) · [Next](../authentication/README.md)
 
 Separate **expected** errors (not found, invalid input) from **unexpected** ones (bugs, lost connections).
 

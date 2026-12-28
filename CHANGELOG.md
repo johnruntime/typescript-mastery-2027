@@ -13,5 +13,6 @@
 - Module 05: configuration and tooling, with a workspace demo and ESLint in CI.
 - Module 06: frontend development, with tested React and Next.js apps.
 - Module 07 (part 1): Node.js, REST, Express, Fastify, validation, errors and logging.
+- Module 07 (part 2): authentication, authorization, PostgreSQL, ORMs and MongoDB.
 - Contribution, conduct and security policies.
 - Type check, link check and CI workflow.

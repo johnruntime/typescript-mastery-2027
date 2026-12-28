@@ -13,8 +13,13 @@ One task API, built in [demo](demo/package.json) with both Express and Fastify.
 | [Middleware](middleware/README.md) | the request pipeline |
 | [Request validation](validation/README.md) | checking input with Zod |
 | [Errors and logging](error-handling-and-logging/README.md) | safe responses, structured logs |
+| [Authentication](authentication/README.md) | Argon2id, JWT, refresh rotation, rate limiting |
+| [Authorization](authorization/README.md) | roles and ownership |
+| [PostgreSQL](postgres/README.md) | pooling, transactions, migrations |
+| [Drizzle and Prisma](orms/README.md) | typed database access |
+| [MongoDB](mongodb/README.md) | documents, validation, indexes |
 
-Still to be written: authentication, authorisation, PostgreSQL, MongoDB, Redis, background jobs, WebSockets, NestJS and clean architecture.
+Still to be written: Redis, background jobs, WebSockets, NestJS and clean architecture.
 
 ## Run it
 
@@ -25,4 +30,4 @@ npm run check
 npm run start:express   # or start:fastify
 ```
 
-The demo keeps data in memory and has no authentication yet, so do not deploy it.
+The demos are for learning. The API and authentication demos keep data in memory, so do not deploy them.
