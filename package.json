@@ -15,7 +15,7 @@
     "lint": "npm --prefix tools/lint install --no-audit --no-fund && tools/lint/node_modules/.bin/eslint -c tools/lint/eslint.config.js .",
     "demo:workspace": "cd 05-typescript-configuration/monorepos/demo && npm install --no-audit --no-fund && tsc -b && node packages/app/dist/main.js",
     "check": "npm run format:check && npm run typecheck && npm run links && npm run examples && npm run demo:decorators && npm run demo:workspace",
-    "format:check": "prettier --check \"**/*.{js,cjs,ts,json,yml}\""
+    "format:check": "prettier --check \"**/*.{js,cjs,ts,tsx,json,yml}\""
   },
   "devDependencies": {
     "@types/node": "^26.0.0",

@@ -11,5 +11,6 @@
 - Module 03: Intermediate TypeScript, with eleven lessons.
 - Module 04: Advanced TypeScript, with decorator and Compiler API demos.
 - Module 05: configuration and tooling, with a workspace demo and ESLint in CI.
+- Module 06: frontend development, with tested React and Next.js apps.
 - Contribution, conduct and security policies.
 - Type check, link check and CI workflow.

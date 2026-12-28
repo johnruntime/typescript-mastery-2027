@@ -1,6 +1,6 @@
 # Module 05: Configuration and tooling
 
-[Home](../README.md) · [Previous module](../04-advanced-typescript/README.md)
+[Home](../README.md) · [Previous module](../04-advanced-typescript/README.md) · [Next module](../06-frontend-development/README.md)
 
 | Lesson | Covers |
 |--------|--------|
