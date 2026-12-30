@@ -119,3 +119,5 @@ jobs:
           node-version: 26
       - working-directory: 09-software-architecture/demo
         run: npm install && npm run check
+      - working-directory: 10-system-design/demo
+        run: npm install && npm run check

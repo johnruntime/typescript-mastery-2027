@@ -1,6 +1,6 @@
 # Module 09: Software architecture
 
-[Home](../README.md) · [Previous module](../08-type-safe-engineering/README.md)
+[Home](../README.md) · [Previous module](../08-type-safe-engineering/README.md) · [Next module](../10-system-design/README.md)
 
 Architecture is deciding where things go so that change stays cheap. Every choice here has a cost.
 

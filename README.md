@@ -52,7 +52,7 @@ Study schedules for 30 to 180 days are in [ROADMAP.md](ROADMAP.md). If you are n
 | 07 | [Backend](07-backend-development/README.md) (Node.js, Express, Fastify, NestJS, databases) | Ready |
 | 08 | [Type-safe engineering](08-type-safe-engineering/README.md) (Zod, API contracts) | Ready |
 | 09 | [Software architecture](09-software-architecture/README.md) | Ready |
-| 10 | System design and case studies | Planned |
+| 10 | [System design and case studies](10-system-design/README.md) | In progress |
 | 11 | Testing | Planned |
 | 12 | DevOps and production | Planned |
 | 13 | Real-world projects (CLI to microservices) | Planned |

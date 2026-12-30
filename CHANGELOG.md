@@ -17,5 +17,6 @@
 - Module 07 (part 3): Redis, BullMQ, WebSockets, NestJS and clean architecture.
 - Module 08: runtime validation, contracts and end-to-end type safety.
 - Module 09: software architecture, with a tested patterns demo.
+- Module 10 (part 1): system design fundamentals with a tested demo.
 - Contribution, conduct and security policies.
 - Type check, link check and CI workflow.
