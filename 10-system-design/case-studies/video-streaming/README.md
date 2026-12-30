@@ -1,6 +1,6 @@
 # Case study: Video streaming
 
-[Previous](../notification-service/README.md) · [Case studies](../README.md)
+[Previous](../notification-service/README.md) · [Case studies](../README.md) · [Next](../social-media/README.md)
 
 ## Problem
 
