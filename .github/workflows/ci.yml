@@ -110,3 +110,12 @@ jobs:
           node-version: 26
       - working-directory: 08-type-safe-engineering/demo
         run: npm install && npm run check
+  architecture:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 26
+      - working-directory: 09-software-architecture/demo
+        run: npm install && npm run check

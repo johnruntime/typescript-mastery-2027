@@ -1,6 +1,6 @@
 # Module 08: Type-safe engineering
 
-[Home](../README.md) · [Previous module](../07-backend-development/README.md)
+[Home](../README.md) · [Previous module](../07-backend-development/README.md) · [Next module](../09-software-architecture/README.md)
 
 Compile-time types catch mistakes in your code. Runtime validation catches bad data from everywhere else. You need both.
 
