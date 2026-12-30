@@ -121,3 +121,5 @@ jobs:
         run: npm install && npm run check
       - working-directory: 10-system-design/demo
         run: npm install && npm run check
+      - working-directory: 10-system-design/case-studies/demo
+        run: npm install && npm run check

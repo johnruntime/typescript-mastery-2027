@@ -1,6 +1,6 @@
 # Observability
 
-[Previous](../message-queues/README.md) · [Module](../README.md)
+[Previous](../message-queues/README.md) · [Module](../README.md) · [Case studies](../case-studies/README.md)
 
 Observability is being able to ask why a system behaves as it does from what it emits.
 

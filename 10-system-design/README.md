@@ -13,7 +13,7 @@
 | [Message queues and brokers](message-queues/README.md) | asynchronous communication |
 | [Observability](observability/README.md) | logs, metrics, traces |
 
-Case studies are still to be written.
+See the [case studies](case-studies/README.md).
 
 ## Run the demo
 
